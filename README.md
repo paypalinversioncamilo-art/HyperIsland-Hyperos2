@@ -1,9 +1,13 @@
 # iDroid-Next
 
-Clean working branch for the iDroid compatibility project.
+Working branch for the iDroid ARM64 compatibility project.
 
-Target: Android ARM64 devices without FEAT_LSE, initially Snapdragon 685.
+## Source
 
-Base source: tiann/iDroid at `4dd8a9ade0fcb81839612122e55c1730877cf5cc`.
+The upstream iDroid source is pinned as a Git submodule at commit
+`4dd8a9ade0fcb81839612122e55c1730877cf5cc`.
 
-Status: source import and build pipeline are not yet configured. No APK has been built.
+Initial target: Android ARM64 devices without FEAT_LSE, starting with Snapdragon 685.
+
+The LSE compatibility changes and a reproducible APK build workflow are still in progress.
+No APK is published from this branch yet.

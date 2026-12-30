@@ -1,0 +1,3 @@
+[submodule "iDroid"]
+	path = iDroid
+	url = https://github.com/tiann/iDroid.git
