@@ -154,6 +154,13 @@ jobs:
         with:
           fetch-depth: 0
           submodules: recursive   # all of the history and its tags: the app's version (scripts/build-apk.sh)
+      - name: Apply pinned IpaEngine LSE kernel overlay
+        run: |
+          test "$(git -C iDroid rev-parse HEAD)" = "4dd8a9ade0fcb81839612122e55c1730877cf5cc"
+          test "$(git -C IpaEngine rev-parse HEAD)" = "20ffc52ae016d493e7329ec7ee683aae627dd31c"
+          cp -a IpaEngine/overlay/kernel/. iDroid/kernel/
+          cp IpaEngine/overlay/CMakeLists.txt iDroid/CMakeLists.txt
+
 
       - name: Toolchains
         run: |
