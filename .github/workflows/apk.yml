@@ -160,6 +160,8 @@ jobs:
           test "$(git -C IpaEngine rev-parse HEAD)" = "20ffc52ae016d493e7329ec7ee683aae627dd31c"
           cp -a IpaEngine/overlay/kernel/. iDroid/kernel/
           cp IpaEngine/overlay/CMakeLists.txt iDroid/CMakeLists.txt
+      - name: Disable upstream iDroid updater
+        run: python3 .github/idroid-next-patch.py
 
 
       - name: Toolchains
