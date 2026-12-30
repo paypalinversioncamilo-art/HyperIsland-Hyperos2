@@ -152,9 +152,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
-          submodules: recursive
-        with:
-          fetch-depth: 0   # all of the history and its tags: the app's version (scripts/build-apk.sh)
+          fetch-depth: 0
+          submodules: recursive   # all of the history and its tags: the app's version (scripts/build-apk.sh)
 
       - name: Toolchains
         run: |
